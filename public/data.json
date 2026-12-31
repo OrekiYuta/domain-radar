@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:32:24.196Z",
+  "generatedAt": "2026-12-31T23:27:02.788Z",
   "config": {
     "sldMaxLength": 2,
     "mode": "mixed",
@@ -20,25 +20,18 @@
     ]
   },
   "summary": {
-    "total": 15939,
+    "total": 15916,
     "available": {
-      "total": 1,
-      "standard": 1,
+      "total": 0,
+      "standard": 0,
       "premium": 0
     },
     "unavailable": {
-      "total": 15938,
-      "registered": 9881,
-      "other": 3330,
-      "error": 2727
+      "total": 15916,
+      "registered": 9304,
+      "other": 4417,
+      "error": 2195
     }
   },
-  "results": [
-    {
-      "domain": "h6.nz",
-      "price": "15.60",
-      "currency": "USD",
-      "tier": "standard"
-    }
-  ]
+  "results": []
 }
